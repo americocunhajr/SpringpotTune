@@ -71,12 +71,12 @@ Simulations done with **SpringpotFit** are fully reproducible, as can be seen on
 
 ### Citing SpringpotTune
 We ask the package users to cite the following manuscript in any publications reporting work done with our code or data:
-- *J. G. Telles Ribeiro and A. Cunha Jr, Advanced creep modelling for polymers: a variable-order fractional calculus approach, Proceedings of the Royal Society A, Vol. 481, pp. 20240861, 2025, https://doi.org/10.1098/rspa.2024.0861*
+- *J. G. Telles Ribeiro and A. Cunha Jr, Advanced creep modeling for polymers: a variable-order fractional calculus approach, Proceedings of the Royal Society A, Vol. 481, pp. 20240861, 2025, https://doi.org/10.1098/rspa.2024.0861*
 
 ```
 @article{TellesRibeiro2025SpringpotTune,
    author  = {J. G. {Telles Ribeiro} and A. {Cunha~Jr}},
-   title   = "{Advanced creep modeling for polymers: A variable-order fractional calculus approach}",
+   title   = {Advanced creep modeling for polymers: {A} variable-order fractional calculus approach},
    journal = {Proceedings of the Royal Society A},
    year    = {2025},
    volume  = {481},
